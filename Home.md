@@ -3,5 +3,5 @@ Personal Python collection
 * EngineeringNotation.py - Render a float in engineering notation (with test code).
 * SymbolLookup.py - Perform symbol lookup of complex/nested expressions using gdb.
 * TestPySerial2PortTxRx.py - Test communications between 2 interconnected serial/USB ports.
-* TextToSpeech.py - Convert text to speech on Windows.
+* TextToSpeech.py - Convert text to speech on Windows. tkinter app.
 
