@@ -5,4 +5,5 @@ Personal Python collection
 * TestPySerial2PortTxRx.py - Test communications between 2 interconnected serial/USB ports.
 * TextToSpeech.py - Convert text to speech on Windows. tkinter app.
 * SpiDriverGui - Simple tkinter GUI app for [spidriver](https://github.com/jamesbowman/spidriver)
+* aardvark_i2c_flow.py - reads a Honeywell Zephyr flow meter over i2c using an Aardvark.
 
